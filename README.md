@@ -6,7 +6,11 @@
 </p>
 
 <p align="center">
-  Building at <b>LawnStarter</b>. Previously dLocal, Newsela, Pinterest and PagBank.
+  <b>10+ years</b> building web applications used by millions of people, including products for <b>Pinterest</b>, dLocal, Newsela and PagBank.
+</p>
+
+<p align="center">
+  Now at <b>LawnStarter</b>, where I've helped build <b>AI agent orchestrators</b> and support chatbots.
 </p>
 
 <p align="center">
