@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <b>10+ years</b> building web applications used by millions of people, including products for <b>Pinterest</b>, dLocal, Newsela and PagBank.
+  <b>10+ years</b> building web products, including work for <b>Pinterest</b>, dLocal, Newsela and PagBank.
 </p>
 
 <p align="center">
