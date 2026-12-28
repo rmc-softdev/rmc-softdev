@@ -1,11 +1,18 @@
-### Hey there, I'm Rafa, aka [rmcsoftdev][website] 👨‍💻. Let's [connect][linkedin].
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <img src="assets/hero-light.svg" width="100%" alt="Rafael Marques, Senior Software Engineer. React, Next.js, TypeScript, Node.js, PHP, Python and AWS.">
+  </picture>
+</p>
 
-- 🔭 I'm a React specialist (way before its hype). Also one line-height px means quite a lot to me.
-- 👯 Awesome colleagues have made me a better person. And also a rather restlessly excited developer.
-- 🥅 The first word that comes up in my mind when I think of 2023 is (still): gratitude.
-- ⚡ Fun fact: I used to know how to solve some weird, movie-like physics and I love playing games!
+<p align="center">
+  <b>10+ years</b> building web products, including work for <b>Pinterest</b>, dLocal, Newsela and PagBank.
+</p>
 
----
+<p align="center">
+  Now at <b>LawnStarter</b>, where I've helped build <b>AI agent orchestrators</b> and support chatbots.
+</p>
 
-[website]: https://www.rmcsoftdev.com
-[linkedin]: https://www.linkedin.com/in/rmcsoftdev/
+<p align="center">
+  <a href="https://www.linkedin.com/in/rmcsoftdev/">LinkedIn</a> · <a href="https://www.rmcsoftdev.com">Portfolio</a>
+</p>
